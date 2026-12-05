@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
 }
 
 h1,
@@ -62,7 +63,6 @@ button:hover {
     padding: 12px 20px;
     display: flex;
     align-items: center;
-
     opacity: 0;
     animation: show-bar linear forwards;
     animation-timeline: scroll(root);
@@ -81,10 +81,14 @@ button:hover {
     pointer-events: auto;
 }
 
+.sticky-bar a {
+    margin: 0 auto;
+}
+
 .sticky-bar .logo {
     height: 30px;
     width: auto;
-    margin: 0 auto;
+
 }
 
 .hero-img {
